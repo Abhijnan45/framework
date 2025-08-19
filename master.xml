@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Master Suite">
+<listeners>
+
+<listener class-name="utilityfiles.Extentreportmanager"></listener>
+</listeners>
+
+
+  <test thread-count="5" name="Test">
+  <parameter name="os" value="Windows"></parameter>
+  <parameter name="browser" value="chrome"></parameter>
+  
+    <classes>
+     <class name="testcases.Tc1AccountReg"/> 
+     <class name="testcases.TC002Logintest"/> 
+      <class name="testcases.TC003DDT"></class>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
